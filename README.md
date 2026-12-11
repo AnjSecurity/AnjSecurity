@@ -20,6 +20,10 @@ Experienced Security Consultant with a strong foundation of infrastructure defen
 
 ---
 
+### 🚀 Featured Projects
+- **[OWASP Top 10 for LLMs — Security Testing Playbook](https://github.com/AnjSecurity/llm-security-testing-playbook)** — Structured pentesting checklist, prompt-injection payload suite, and Python response validators for AI applications.
+
+---
 ### 📝 Blogs & Publications
 - **[Understanding the Building Blocks of AI: What Cybersecurity Professionals Should Know](https://community.ibm.com/community/user/blogs/anjali-singh-1/2026/11/30/understanding-the-building-blocks-of-ai-what-cybersecurity-professionals-should-know)** — *IBM Community*
 
